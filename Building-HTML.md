@@ -1,5 +1,3 @@
-## Building HTML
-
 The Element class can be used to build up a data structure that represents an HTML document. Simply instantiate an Element, passing it the tag, text, and any attributes:
 
     dut = Element(u'p')
