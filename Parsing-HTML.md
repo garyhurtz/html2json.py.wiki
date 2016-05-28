@@ -1,5 +1,3 @@
-## Parsing HTML
-
 In addition to allowing you to build up a doucment, the Element also features a *parse(html)* method, which makes it very easy to parse HTML documents into a tree of Elements, which can then be rendered to JSON:
 
     with open(u'document.html', u'r') as infile:
